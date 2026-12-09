@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0012-integer-to-roman) |
+| [0066-plus-one](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/0204-count-primes) |
