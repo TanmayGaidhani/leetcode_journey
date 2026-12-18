@@ -6,23 +6,31 @@ class Solution {
         solve(1,n,k,curr);
         return answer;
 
-        // two loop  not give proper answer
+
+        
+        // some test cases not full fill
         // List<List<Integer>> ans = new ArrayList<>();
-
-        // for (int i = 1; i <= n; i++) {
-        //     for (int j = i + 1; j <= n; j++) {
-
+        // if(n == 1 && k == 1){
+        //     List<Integer> curr = new ArrayList<>();
+        //     curr.add(1);
+        //     ans.add(curr);
+        //     return ans;
+        // }
+        // int i = 1;
+        // while(i < n){
+        //     int j = i+1;
+        //     while(j <= n){
         //         List<Integer> curr = new ArrayList<>();
 
         //         curr.add(i);
         //         curr.add(j);
 
         //         ans.add(curr);
+        //         j++;
         //     }
+        //     i++;
         // }
-
         // return ans;
-
     }
     public void solve(int start,int n,int k,List<Integer> curr){
         if(curr.size() == k){
