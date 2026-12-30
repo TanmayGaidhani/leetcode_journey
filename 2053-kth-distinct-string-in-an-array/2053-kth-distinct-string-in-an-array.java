@@ -1,7 +1,9 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
         HashMap<String,Integer> map = new HashMap<>();
-
+        if(arr.length < k){
+            return "";
+        }
         for(String val : arr){
             map.put(val,map.getOrDefault(val,0)+1);
         }
