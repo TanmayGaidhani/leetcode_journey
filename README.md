@@ -832,4 +832,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/1267-count-servers-that-communicate) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/TanmayGaidhani/leetcode_journey/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
